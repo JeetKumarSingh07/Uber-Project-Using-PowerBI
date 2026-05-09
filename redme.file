@@ -1,0 +1,107 @@
+# 🚖 Uber Power BI Dashboard
+
+An interactive Uber analytics dashboard built using Microsoft Power BI.  
+This project provides insights into booking trends, revenue, distance analysis, and ride performance using visually appealing dashboards.
+
+---
+
+## 📌 Project Overview
+
+This dashboard helps analyze Uber ride data with:
+
+- Total Bookings
+- Lost Bookings
+- Booking Value
+- Total Distance Covered
+- Average Distance
+- Monthly Booking Trends
+- Vehicle Category Insights
+- Interactive Navigation Pages
+
+The project contains multiple report pages with custom UI design and data visualizations.
+
+---
+
+# 🖼 Dashboard Preview
+
+## 🏠 Home Page
+
+![Home Page](screenshots/home_page.png)
+
+---
+
+## 📊 Overview Page
+
+![Overview Page](screenshots/overview_page.png)
+
+---
+
+## 🛠 Tools & Technologies Used
+
+- Microsoft Power BI
+- DAX
+- Power Query
+- Data Modeling
+- Excel / CSV Dataset
+
+---
+
+## 📊 Key Metrics
+
+| Metric | Value |
+|--------|--------|
+| Complete Booking | 19K |
+| Lost Booking | 11K |
+| Booking Value | 10M |
+| Total Distance | 501.20K |
+| Average Distance | 24.61 |
+
+---
+
+## 📂 Project Structure
+
+```bash
+Uber-PowerBI-Dashboard/
+│
+├── Uber Project.pbix
+├── dataset/
+│   └── uber_data.xlsx
+├── screenshots/
+│   ├── home_page.png
+│   └── overview_page.png
+└── README.md
+```
+
+---
+
+## ✨ Features
+
+- Interactive dashboard
+- Dynamic KPI cards
+- Monthly trend analysis
+- Vehicle category selection
+- Modern UI design
+- Navigation between pages
+
+---
+
+## 🚀 How to Use
+
+1. Download the `.pbix` file
+2. Open in Microsoft Power BI Desktop
+3. Refresh dataset if needed
+4. Explore dashboard insights
+
+---
+
+
+## 📈 Future Improvements
+
+- Add real-time data connection
+- Add map visualization
+- Add customer analytics
+- Add ride cancellation analysis
+
+---
+
+## 👨‍💻 Author
